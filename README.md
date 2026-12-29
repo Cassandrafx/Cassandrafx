@@ -1,6 +1,6 @@
 <div align="center">
 
-### Merhaba, ben Yuki! 👋
+### Merhaba, ben Cassandra! 👋
 <img src = "https://cdn.discordapp.com/emojis/1397610243998875819.webp?size=96" high="20px" width="30px">
 
 [![GitHub yukifxx](https://img.shields.io/github/followers/Cassandrafx?label=follow&style=social)](https://github.com/yukifxx)&nbsp;
