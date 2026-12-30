@@ -38,10 +38,6 @@
 <img src='https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white'/>
 <img src='https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white'/>
 <img src='https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white'/>
-<img src='https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white'/>
-<img src='https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white'/>
-<img src='https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white'/>
-<img src='https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white'/>
 <img src='https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white'/>
 <img src='https://img.shields.io/badge/Ember.js-E04E39?style=for-the-badge&logo=emberdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white'/>
