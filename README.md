@@ -105,10 +105,11 @@
 ## 📫 Bana Ulaşın
 
 <div align="center">
-  <a href="https://discord.com/users/383275532957122560" target="blank_"><img src="https://img.shields.io/badge/discord%20-5865F2.svg?&style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://sptfy.com/andale" target="blank_"><img src="https://img.shields.io/badge/Spotify%20-1ED760.svg?&style=for-the-badge&logo=spotify&logoColor=white"></a>
-  <a href="https://github.com/Cassandrafx" target="blank_"><img src="https://img.shields.io/badge/GitHub%20-181717.svg?&style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.instagram.com/cassandraaaep" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/></a>
+  <a href="https://discord.com/users/383275532957122560" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://sptfy.com/andale" target="_blank"><img src="https://img.shields.io/badge/Spotify-1ED760.svg?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/></a>
+  <a href="https://github.com/Cassandrafx" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.instagram.com/cassandraaaep" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:ADRESIN@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </div>
 
 <div align="center" style="width: 100%; margin: 0 auto; padding: 0; box-sizing: border-box;">
