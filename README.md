@@ -51,8 +51,6 @@
 <img src='https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white'/>
 <img src='https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white'/>
 <img src='https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white'/>
-<img src='https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white'/>
-<img src='https://img.shields.io/badge/Lit-324FFF?style=for-the-badge&logo=lit&logoColor=white'/>
 <img src='https://img.shields.io/badge/Ember.js-E04E39?style=for-the-badge&logo=emberdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white'/>
 <img src='https://img.shields.io/badge/PostCSS-DD3A0A?style=for-the-badge&logo=postcss&logoColor=white'/>
