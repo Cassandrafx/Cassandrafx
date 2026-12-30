@@ -54,16 +54,9 @@
 <img src='https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white'/>
 <img src='https://img.shields.io/badge/Lit-324FFF?style=for-the-badge&logo=lit&logoColor=white'/>
 <img src='https://img.shields.io/badge/Ember.js-E04E39?style=for-the-badge&logo=emberdotjs&logoColor=white'/>
-<img src='https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white'/>
-<img src='https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white'/>
 <img src='https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white'/>
-<img src='https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white'/>
-<img src='https://img.shields.io/badge/Less-1D365D?style=for-the-badge&logo=less&logoColor=white'/>
 <img src='https://img.shields.io/badge/PostCSS-DD3A0A?style=for-the-badge&logo=postcss&logoColor=white'/>
-<img src='https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black'/>
-<img src='https://img.shields.io/badge/Rollup-EC4A3F?style=for-the-badge&logo=rollupdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white'/>
-<img src='https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black'/>
 </p>
 ### Backend & Veritabanı
 <p align="center">
