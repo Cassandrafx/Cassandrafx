@@ -33,8 +33,6 @@
 <img src='https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black'/>
 <img src='https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB'/>
 <img src='https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black'/>
-<img src='https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white'/>
-<img src='https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white'/>
 <img src='https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white'/>
 <img src='https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white'/>
 <img src='https://img.shields.io/badge/Ember.js-E04E39?style=for-the-badge&logo=emberdotjs&logoColor=white'/>
