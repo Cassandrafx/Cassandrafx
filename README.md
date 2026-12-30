@@ -68,12 +68,20 @@
 
 ### Araçlar & İşletim Sistemi
 <p align="center">
-  <img src='https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white'/>
-  <img src='https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white'/>
-  <img src='https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows-11&logoColor=white'/>
-  <img src='https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white'/>
-  <img src='https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white'/>
-  <img src='https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white'/>
+<img src='https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white'/>
+<img src='https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white'/>
+<img src='https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows-11&logoColor=white'/>
+<img src='https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white'/>
+<img src='https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white'/>
+<img src='https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white'/>
+<img src='https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white'/>
+<img src='https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white'/>
+<img src='https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white'/>
+<img src='https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white'/>
+<img src='https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white'/>
+<img src='https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black'/>
+<img src='https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macos&logoColor=white'/>
+<img src='https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white'/>
 </p>
 
 
