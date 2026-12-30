@@ -35,7 +35,6 @@
 <img src='https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white'/>
 <img src='https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white'/>
-<img src='https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white'/>
 <img src='https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white'/>
 <img src='https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white'/>
 <img src='https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black'/>
@@ -46,7 +45,6 @@
 <img src='https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white'/>
 <img src='https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white'/>
 <img src='https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white'/>
-<img src='https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white'/>
 <img src='https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white'/>
 <img src='https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white'/>
 <img src='https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white'/>
