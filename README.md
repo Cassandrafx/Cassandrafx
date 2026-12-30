@@ -28,9 +28,6 @@
 <img src='https://img.shields.io/badge/Tailwind_CSS-38Bdf8?style=for-the-badge&logo=tailwind-css&logoColor=white'/>
 <img src='https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white'/>
 <img src='https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white'/>
-<img src='https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white'/>
-<img src='https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white'/>
-<img src='https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white'/>
 <img src='https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white'/>
 <img src='https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white'/>
