@@ -35,8 +35,36 @@
 <img src='https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white'/>
 <img src='https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white'/>
 <img src='https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white'/>
+<img src='https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white'/>
+<img src='https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white'/>
+<img src='https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white'/>
+<img src='https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black'/>
+<img src='https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white'/>
+<img src='https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB'/>
+<img src='https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black'/>
+<img src='https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white'/>
+<img src='https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white'/>
+<img src='https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white'/>
+<img src='https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white'/>
+<img src='https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white'/>
+<img src='https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white'/>
+<img src='https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white'/>
+<img src='https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white'/>
+<img src='https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white'/>
+<img src='https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white'/>
+<img src='https://img.shields.io/badge/Lit-324FFF?style=for-the-badge&logo=lit&logoColor=white'/>
+<img src='https://img.shields.io/badge/Ember.js-E04E39?style=for-the-badge&logo=emberdotjs&logoColor=white'/>
+<img src='https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white'/>
+<img src='https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white'/>
+<img src='https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white'/>
+<img src='https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white'/>
+<img src='https://img.shields.io/badge/Less-1D365D?style=for-the-badge&logo=less&logoColor=white'/>
+<img src='https://img.shields.io/badge/PostCSS-DD3A0A?style=for-the-badge&logo=postcss&logoColor=white'/>
+<img src='https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black'/>
+<img src='https://img.shields.io/badge/Rollup-EC4A3F?style=for-the-badge&logo=rollupdotjs&logoColor=white'/>
+<img src='https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white'/>
+<img src='https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black'/>
 </p>
-
 ### Backend & Veritabanı
 <p align="center">
   <img src='https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white'/>
